@@ -1,0 +1,65 @@
+/* Estilo Retro Locadora 90s */
+
+body {
+    background-color: #008080; /* A cor clássica "Teal" do Windows 95 */
+    color: #000000;
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+    background-image: url('https://www.transparenttextures.com/patterns/cubes.png'); /* Textura sutil */
+}
+
+h1 {
+    background-color: #000080; /* Azul Marinho */
+    color: #FFFF00; /* Amarelo vibrante */
+    text-align: center;
+    padding: 15px;
+    border: 4px ridge #ffffff;
+    text-shadow: 2px 2px #ff0000;
+    font-family: "Comic Sans MS", cursive, sans-serif; /* O terror dos designers, a glória dos anos 90 */
+}
+
+h2 {
+    color: #ffffff;
+    background: linear-gradient(to right, #800080, #ff00ff);
+    padding: 5px 10px;
+    border-bottom: 3px dashed #ffff00;
+    width: fit-content;
+}
+
+/* Listas com cara de site antigo */
+ol, ul {
+    background-color: #c0c0c0; /* Cinza clássico de janelas */
+    border: 2px solid #ffffff;
+    border-right-color: #808080;
+    border-bottom-color: #808080;
+    padding: 20px 40px;
+    box-shadow: 5px 5px 0px #000000;
+}
+
+li {
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #000080;
+}
+
+/* Simulando o efeito de botão 3D nas imagens */
+img {
+    border: 5px solid #c0c0c0;
+    border-left-color: #ffffff;
+    border-top-color: #ffffff;
+    border-right-color: #808080;
+    border-bottom-color: #808080;
+    margin: 10px;
+    filter: contrast(1.2); /* Imagem com cara de scan antigo */
+}
+
+/* Efeito de destaque ao passar o mouse (Hover) */
+li:hover {
+    background-color: #ffff00;
+    cursor: pointer;
+}
+
+/* Um toque final: o cursor de interrogação ou ampulheta era comum */
+html {
+    cursor: auto;
+}
